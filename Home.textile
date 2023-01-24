@@ -3,9 +3,9 @@ Welcome to the PB2 wiki!
 ***
 PB2 came from member nicknames Start at
 
-P is Pipe (ไปป์): Konhcanon Maneejamsai
-B is Bam (แบม): Pramerasamee Laiwijit
-B is Blue (บลู): Suchanat Hantayoong
+P is Pipe (DevOps): Konhcanon Maneejamsai ๖๗
+B is Bam (Developer): Pramerasamee Laiwijit
+B is Blue (Cloud architect): Suchanat Hantayoong
 
 ***
 We are Computer Science students. This Repository are about our coursework and project that we are interested.

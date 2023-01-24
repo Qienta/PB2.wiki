@@ -9,5 +9,6 @@ B is Blue (บลู):
 
 ***
 We are Computer Science students. This Repository are about our coursework and project that we are interested.
+Our project is **POS with AWS cloud services**.
 
 

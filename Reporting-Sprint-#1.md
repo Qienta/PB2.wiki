@@ -4,3 +4,4 @@
 * สิ่งที่ต้องเขียนเพิ่มเติมใน Github
 * การวางแผนการ Sprint
 * แบ่งงาน
+![image](https://user-images.githubusercontent.com/98828377/219868457-8ecc8e18-49f2-4dd9-a04f-6604028c5422.png)

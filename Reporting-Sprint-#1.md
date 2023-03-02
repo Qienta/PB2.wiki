@@ -9,7 +9,7 @@
 
 ## 2022/02/24 : ประชุมครั้งที่สอง
 * สรุปการออกแบบภาพรวมระบบและเหตุผลของแต่ละคนเพื่อสร้าง overview architecture diagram
-![image](https://user-images.githubusercontent.com/123440496/222413424-2fc44830-4140-4fd2-a8d2-84440adaadb8.png)
+![image](https://user-images.githubusercontent.com/123440496/222416741-3de95075-697a-4805-8e4a-43bcfbb23657.png)
 * สรุป overview architecture diagram ที่ได้ หลังจาก discuss กัน
 ![image](https://user-images.githubusercontent.com/101278766/221214026-62bb22c4-7b90-46c8-be78-6aeaaf7fa3b6.png)
 

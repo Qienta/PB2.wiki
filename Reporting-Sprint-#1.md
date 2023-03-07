@@ -51,4 +51,5 @@ AWS S3 (Storage) :
 นอกจากนี้เป็นบริการที่เหมาะกับการทำ Data lake, Big data เพื่อนำข้อมูลไปฝึกฝน model
 
 ## 07/03/2023 : แก้ไขงานหลัง Commentation
+เพิ่มรายชื่อของ services และ ข้อมูลที่จะส่งไปให้เป็น input
 ![image](https://user-images.githubusercontent.com/101278766/223440292-2a3fa6b4-9438-4fb9-85da-85892cc5fd08.png)

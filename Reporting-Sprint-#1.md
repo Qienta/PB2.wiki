@@ -38,11 +38,11 @@ Highly cost effective: Lambda เป็น stateless ที่จะทำงา
 
 | well Architected\services | S3 (storage) | Right-aligned |
 | ----- | ----- | ----- |
-| Security  | สามารถให้สิทธิการเข้าถึงตั้งแต่ bucket <br>จนไปถึงเจาะจง object ได้     | git status    |
-| Operational Excellence     | สามารถติดตามขนาดพื้นที่ที่ใช้ไปได้ <br>สามารถย้ายข้อมูลไปอีกประเภทการจัดเก็บได้      | git diff      |
-| Reliability | สามารถเข้าถึงได้เมื่อต้องการ <br>เก็บได้ไม่จำกัดแต่ขนาดต้องไม่เกิน 5TB ต่อ 1 object     | git status    |
-| Performance Efficiency | รองรับการจัดเก็บแบบ object <br>ซึ่งข้อมูลที่นำเข้ามาเป็น audio file <br>สามารถจัดการการเข้าถึงด้วย S3 Access Points     | git status    |
-| Cost Optimization | คิดค่าใช้จ่ายจากขนาดของ Object และรูปแบบการเก็บ <br>เริ่มต้นที่ 0.023 USD / GB     | git status    |
+| Security  | สามารถให้สิทธิการเข้าถึงตั้งแต่ bucket <br>จนไปถึงเจาะจง object ได้     |     |
+| Operational Excellence     | สามารถติดตามขนาดพื้นที่ที่ใช้ไปได้ <br>สามารถย้ายข้อมูลไปอีกประเภทการจัดเก็บได้      |      |
+| Reliability | สามารถเข้าถึงได้เมื่อต้องการ <br>เก็บได้ไม่จำกัดแต่ขนาดต้องไม่เกิน 5TB ต่อ 1 object     |     |
+| Performance Efficiency | รองรับการจัดเก็บแบบ object <br>ซึ่งข้อมูลที่นำเข้ามาเป็น audio file <br>สามารถจัดการการเข้าถึงด้วย S3 Access Points     |     |
+| Cost Optimization | คิดค่าใช้จ่ายจากขนาดของ Object และรูปแบบการเก็บ <br>เริ่มต้นที่ 0.023 USD / GB     |     |
 | เหตุผลเพิ่มเติม    |เป็นบริการที่เหมาะกับการทำ Data lake,<br> Big data เพื่อนำข้อมูลไปฝึกฝน model|
 
 

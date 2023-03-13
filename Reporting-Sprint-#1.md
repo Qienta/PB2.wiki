@@ -31,7 +31,6 @@ Highly cost effective: Lambda เป็น stateless ที่จะทำงา
 | Flexible data | มีความยืดหยุ่นในการรองรับโมเดลข้อมูลที่หลากหลายไม่ว่าจะเป็น structured, semi-structured, และ unstructured data การจัดการกับข้อมูลที่ความหลากหลายเหล่านี้เป็นประโยชน์การเก็บข้อมูล เช่น ไฟล์เสียงของทุเรียน metadata และ ผลการวิเคราะห์     | git status    |
 | Security | - สามารถใช้ IAM ได้ เพื่อควบคุมการเข้าถึง database <br> - สามารถ encrypt data ได้ โดยใช้ KMS <br> - มี access control แบบละเอียด สามารถกำหนดค่าได้ ว่าให้ผู้ใช้ หรือ แอปใด สามารถเข้าถึงdata ได้    | git status    |
 | Cost Optimization | เป็นแบบ pay-as-you-go อ้างอิงจากสิ่งที่กำลังทำคือโปรเจคของนักศึกษา ดังนั้นจึงเป็นประโยชน์มากหากสามารถปรับขนาดเพิ่มหรือลดได้ตามความต้องการของกลุ่ม เพื่อควบคุมต้นทุน     | git status    |
-| เหตุผลเพิ่มเติม    |เป็นบริการที่เหมาะกับการทำ Data lake,<br> Big data เพื่อนำข้อมูลไปฝึกฝน model|
 ***
 เหตุลผลการเลือกแต่ละบริการ: 
 
@@ -42,6 +41,7 @@ Highly cost effective: Lambda เป็น stateless ที่จะทำงา
 | Reliability | สามารถเข้าถึงได้เมื่อต้องการ <br>เก็บได้ไม่จำกัดแต่ขนาดต้องไม่เกิน 5TB ต่อ 1 object     | git status    |
 | Performance Efficiency | รองรับการจัดเก็บแบบ object <br>ซึ่งข้อมูลที่นำเข้ามาเป็น audio file <br>สามารถจัดการการเข้าถึงด้วย S3 Access Points     | git status    |
 | Cost Optimization | คิดค่าใช้จ่ายจากขนาดของ Object และรูปแบบการเก็บ <br>เริ่มต้นที่ 0.023 USD / GB     | git status    |
+| เหตุผลเพิ่มเติม    |เป็นบริการที่เหมาะกับการทำ Data lake,<br> Big data เพื่อนำข้อมูลไปฝึกฝน model|
 
 
 

@@ -1,5 +1,7 @@
 # **Sprint #1**
 
+Our Trello : https://trello.com/b/C9Vbs4H4/cs-333-boarding
+
 ## 2022/02/18 : ประชุมครั้งแรก
 * สิ่งที่ต้องเขียนเพิ่มเติมใน Github
 * การวางแผนการ Sprint

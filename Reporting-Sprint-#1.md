@@ -17,6 +17,16 @@
 
 
 ### เหตุผลที่เลือกแต่ละบริการ
+### เหตุผลที่เลือกแต่ละบริการ
+| well Architected\services | AWS Lambda (Compute) | Right-aligned |
+| ----- | ----- | ----- |
+| Security  |  | git status    |
+| Operational Excellence     |  | git diff      |
+| Reliability |  | git status    |
+| Performance Efficiency |  | git status    |
+| Cost Optimization |  | git status    |
+| เหตุผลเพิ่มเติม    |  |
+
 AWS Lambda (Compute) :
 Lambda สามารถใช้เตรียมข้อมูลไว้ล่วงหน้าก่อนจะป้อนลงในโมเดลแมชชีนเลิร์นนิ่ง (Machine Learning) เมื่อมีสิทธิ์การเข้าถึง Lambda สามารถช่วยเหลือในการจัดการและการจัดเตรียมโครงสร้างพื้นฐานเพื่อทำให้การปรับขนาดเป็นเรื่องง่ายขึ้นได้ และยังสามารถใช้สร้างฟังก์ชันที่ขับเคลื่อนด้วยเหตุการณ์บางอย่างที่ตั้งค่าไว้เพื่อการสื่อสารระหว่างบริการที่แยกจากกัน
 

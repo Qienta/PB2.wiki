@@ -25,9 +25,7 @@
 | Well-Architected Framework | AWS Fargate | AWS Lambda |
 | ----- | ----- | ----- |
 | Operational Excellence  | Fargate มีความยืดหยุ่นในการสร้างและเรียกใช้งาน container ซึ่งช่วยให้สามารถจัดการและปรับแต่งแอปพลิเคชันได้อย่างสะดวกสบาย นอกจากนี้ Fargate ยังสามารถตั้งค่า Auto Scaling เพื่อตอบสนองต่อการใช้งานของแอปพลิเคชันอย่างมีประสิทธิภาพ | Lambda มีการจัดการทรัพยากรอย่างมีประสิทธิภาพโดยไม่ต้องกังวลเรื่องการตั้งค่าเครื่อง EC2 เหมือนกับการใช้ Fargate นอกจากนี้ Lambda ยังมีความยืดหยุ่นในการสร้างและเรียกใช้งานฟังก์ชันได้อย่างสะดวกและรวดเร็ว | 
-
-
-| Security |  | git diff      |
+| Security | Fargate มีคุณสมบัติ IAM role ที่ช่วยให้ผู้ใช้งานสามารถกำหนดสิทธิ์การเข้าถึงของบัญชี AWS ได้อย่างแม่นยำ และสามารถเข้าถึงแอปพลิเคชันได้อย่างปลอดภัย |  |
 | Reliability |  | git status    |
 | Performance Efficiency |  | git status    |
 | Cost Optimization |  | git status    |

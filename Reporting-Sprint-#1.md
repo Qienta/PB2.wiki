@@ -17,7 +17,6 @@
 
 
 ### เหตุผลที่เลือกแต่ละบริการ
-### เหตุผลที่เลือกแต่ละบริการ
 
 | Well-Architected Framework | AWS Fargate | AWS Lambda |
 | ----- | ----- | ----- |

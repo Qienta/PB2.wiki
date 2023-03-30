@@ -21,7 +21,7 @@
 
 
 ## 2022/03/30: ประชุม
-สร้าง IAM รวมทุกคนใน Project เพิ่ม VPC ใน Architecture
+สร้าง IAM รวมทุกคนใน Project คุยเรื่องเพิ่ม VPC ใน Architecture สำหรับ Sprint นี้
 เชื่อมต่อไลน์กับ AWS ได้แล้ว ได้ link ที่เก็บ content แล้วแต่ยังไม่สามารถเพิ่ม authorization ยังไม่สามารถเช็คได้ว่า content ที่ได้มาเป็นอะไร
 ![image](https://user-images.githubusercontent.com/98828377/228848441-59daeabc-f406-4520-87c0-9fecc4d67e88.png)
 ได้ลองทำส่งไฟล์ Audio จาก Django Framework ของ Python ส่งไปเก็บที่ S3 สำเร็จ นัดอีกครั้งเพื่อคุยกันก่อน present ใน Sprint

@@ -21,9 +21,8 @@
 
 
 ## 2022/03/30: ประชุม
-เชื่อมต่อไลน์กับ AWS ได้แล้ว แต่ยังไม่สามารถเพิ่ม authorization
-ยังไม่สามารถเช็คได้ว่า content ที่ได้มาเป็นของจริงหรือป่าว
-![image](https://user-images.githubusercontent.com/98828377/228848441-59daeabc-f406-4520-87c0-9fecc4d67e88.png)
 สร้าง IAM รวมทุกคนใน Project 
+เชื่อมต่อไลน์กับ AWS ได้แล้ว ได้ link ที่เก็บ content แล้วแต่ยังไม่สามารถเพิ่ม authorization ยังไม่สามารถเช็คได้ว่า content ที่ได้มาเป็นอะไร
+![image](https://user-images.githubusercontent.com/98828377/228848441-59daeabc-f406-4520-87c0-9fecc4d67e88.png)
 ได้ลองทำส่งไฟล์ Audio จาก Django Framework ของ Python ส่งไปเก็บที่ S3 สำเร็จ
 สรุปสิ่งที่จะ present ใน Sprint 2

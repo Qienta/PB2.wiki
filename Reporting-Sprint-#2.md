@@ -18,9 +18,8 @@
 คุยกันว่า Sprint 2 จะต้องได้อะไรบ้าง
 อัพเดทงานปัจจุบันว่าแต่ละคนจะเริ่มต้นการทำงานอย่างไร และนัดวันประชุมเพื่ออัพเดทงานอีกครั้ง
 
-Code ของ Lambda function "API_callLD"
-`
-import json
+Code ของ Lambda function API_callLD
+`import json
 import os
 
 

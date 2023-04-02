@@ -19,7 +19,8 @@
 อัพเดทงานปัจจุบันว่าแต่ละคนจะเริ่มต้นการทำงานอย่างไร และนัดวันประชุมเพื่ออัพเดทงานอีกครั้ง
 
 Code ของ Lambda function API_callLD
-`import json
+`
+import json
 import os
 
 

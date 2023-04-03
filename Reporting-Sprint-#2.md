@@ -2,7 +2,7 @@
 LINE CHAT BOT DEMO : 
     
 ![image](https://user-images.githubusercontent.com/123440496/229601136-1c12a3ec-1a93-4df1-a3eb-f73afe36d283.png)
-          QR CODE :  ![image](https://user-images.githubusercontent.com/123440496/229522524-dd5868e5-c3b6-41b4-9697-d9abd5a0f57f.png)
+![image](https://user-images.githubusercontent.com/123440496/229522524-dd5868e5-c3b6-41b4-9697-d9abd5a0f57f.png)
 
 
 

@@ -40,6 +40,7 @@ Goal มี 2 ข้อ 1.สร้างให้ได้สำเร็จ 1 
 - Set up LineChatBot ให้มีความเข้าใจง่ายในการใช้งาน และมีการตอบกลับผู้ใช้
 - ทำให้ Line เชื่อมต่อกับ Lamda Function ได้ (Web Hook)
 - ทำให้เมื่อผู้ใช้ส่งไฟล์เสียงเข้ามา ไฟล์เสียงจะถูกเก็บเข้าไปใน S3 (ในรูปแบบ JSON file)
+- เพิ่มการออกแบบ Security (VPC) ลงไปใน Architecture overview ของ project 
 ![image](https://user-images.githubusercontent.com/123440496/229604678-88610d5c-179f-4cda-bd69-c03777b0ac30.png)
 
 สิ่งที่ได้พูดคุยกันในการประชุม

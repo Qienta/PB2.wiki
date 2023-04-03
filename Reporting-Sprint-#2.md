@@ -30,3 +30,19 @@ LINE CHAT BOT DEMO :
 เชื่อมต่อไลน์กับ AWS ได้แล้ว ได้ link ที่เก็บ content แล้วแต่ยังไม่สามารถเพิ่ม authorization ยังไม่สามารถเช็คได้ว่า content ที่ได้มาเป็นอะไร
 ![image](https://user-images.githubusercontent.com/98828377/228848441-59daeabc-f406-4520-87c0-9fecc4d67e88.png)
 ได้ลองทำส่งไฟล์ Audio จาก Django Framework ของ Python ส่งไปเก็บที่ S3 สำเร็จ นัดอีกครั้งเพื่อคุยกันก่อน present ใน Sprint
+
+## 2022/04/03: ประชุม
+สรุป Sprint 2
+Goal มี 2ข้อ 1.สร้างให้ได้สำเร็จ 1 funcrion/ 2.เพิ่มConecept ของเรื่อง Security ใน Architecture ของ Project
+ซึ่งเราได้ทำสำเร็จทั้ง 2 ข้อนี้ 
+
+สิ่งที่เราได้ทำไปใน Sprint นี้
+- Set up LineChatBot ให้มีความเข้าใจง่ายในการใช้งาน และมีการตอบกลับผู้ใช้
+- ทำให้ Line เชื่อมต่อกับ Lamda Function ได้ (Web Hook)
+- ทำให้เมื่อผู้ใช้ส่งไฟล์เสียงเข้ามา ไฟล์เสียงจะถูกเก็บเข้าไปใน S3 (ในรูปแบบ JSON file)
+![image](https://user-images.githubusercontent.com/123440496/229604678-88610d5c-179f-4cda-bd69-c03777b0ac30.png)
+
+สิ่งที่ได้พูดคุยกันในการประชุม
+- คุยกันถึงเนื้อหาที่รายงานภายในห้องเรียน
+- ได้มีการกำหนดขอบเขคที่คาดหวังใน sprint 3
+

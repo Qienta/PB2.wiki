@@ -31,9 +31,15 @@ LINE CHAT BOT DEMO :
 ![image](https://user-images.githubusercontent.com/98828377/228848441-59daeabc-f406-4520-87c0-9fecc4d67e88.png)
 ได้ลองทำส่งไฟล์ Audio จาก Django Framework ของ Python ส่งไปเก็บที่ S3 สำเร็จ นัดอีกครั้งเพื่อคุยกันก่อน present ใน Sprint
 
+## 2022/04/02: ประชุม
+สรุป Sprint 2
+อัพเดทความคืบหน้าจากการทำงาน 
+- เพิ่มการออกแบบ Security (VPC) ลงไปใน Architecture overview ของ project 
+![image](https://user-images.githubusercontent.com/101278766/229684789-e85b36a0-1daa-44cd-bedb-f9801fbefd0e.png)
+
 ## 2022/04/03: ประชุม
 สรุป Sprint 2
-Goal มี 2 ข้อ 1.สร้างให้ได้สำเร็จ 1 funcrion/ 2.เพิ่มConecept ของเรื่อง Security ใน Architecture ของ Project
+Goal มี 2 ข้อ 1.สร้างให้ได้สำเร็จ 1 function/ 2.เพิ่มConecept ของเรื่อง Security ใน Architecture ของ Project
 (ซึ่งเราได้ทำสำเร็จตามเป้าหมาย)
 
 สิ่งที่เราได้ทำไปใน Sprint นี้
@@ -41,9 +47,6 @@ Goal มี 2 ข้อ 1.สร้างให้ได้สำเร็จ 1 
 - ทำให้ Line เชื่อมต่อกับ Lamda Function ได้ (Web Hook)
 - ทำให้เมื่อผู้ใช้ส่งไฟล์เสียงเข้ามา ไฟล์เสียงจะถูกเก็บเข้าไปใน S3 (ในรูปแบบ JSON file)
 ![image](https://user-images.githubusercontent.com/123440496/229604678-88610d5c-179f-4cda-bd69-c03777b0ac30.png)
-
-- เพิ่มการออกแบบ Security (VPC) ลงไปใน Architecture overview ของ project 
-![image](https://user-images.githubusercontent.com/101278766/229684789-e85b36a0-1daa-44cd-bedb-f9801fbefd0e.png)
 
 สิ่งที่ได้พูดคุยกันในการประชุม
 - คุยกันถึงเนื้อหาที่จะรายงานภายในห้องเรียน

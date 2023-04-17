@@ -2,14 +2,14 @@
 
 *Our Trello : https://trello.com/b/C9Vbs4H4/cs-333-boarding*
 
-## 2022/02/18 : ประชุมครั้งแรก
+## 2023/02/18 : ประชุมครั้งแรก
 * สิ่งที่ต้องเขียนเพิ่มเติมใน Github
 * การวางแผนการ Sprint
 * แบ่งงาน ให้แต่ละคนศึกษาระบบของ AWS ที่เกี่ยวข้องเพื่อออกแบบภาพรวมระบบ
 ![image](https://user-images.githubusercontent.com/98828377/219868457-8ecc8e18-49f2-4dd9-a04f-6604028c5422.png)
 
 
-## 2022/02/24 : ประชุมครั้งที่สอง
+## 2023/02/24 : ประชุมครั้งที่สอง
 * สรุปการออกแบบภาพรวมระบบและเหตุผลของแต่ละคนเพื่อสร้าง overview architecture diagram
 ![image](https://user-images.githubusercontent.com/123440496/222416741-3de95075-697a-4805-8e4a-43bcfbb23657.png)
 * สรุป overview architecture diagram ที่ได้ หลังจาก discuss กัน
@@ -48,6 +48,6 @@
 
 
 
-## 07/03/2023 : แก้ไขงานหลัง Commentation
+## 2023/03/07 : แก้ไขงานหลัง Commentation
 เพิ่มรายชื่อของ services และ ข้อมูลที่จะส่งไปให้เป็น input
 ![image](https://user-images.githubusercontent.com/101278766/223440292-2a3fa6b4-9438-4fb9-85da-85892cc5fd08.png)

@@ -24,7 +24,6 @@ import boto3
 def lambda_handler(event, context):
     dynamodb = boto3.resource('dynamodb')
     table = dynamodb.Table('sound')
-    
     if 'id' not in event:
         return {
             'statusCode': 400,

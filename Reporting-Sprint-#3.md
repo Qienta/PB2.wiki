@@ -18,30 +18,6 @@
 
 Lambda function for DynamoDB
 
-import json
-import boto3
-
-def lambda_handler(event, context):
-    dynamodb = boto3.resource('dynamodb')
-    table = dynamodb.Table('sound')
-    
-    if 'id' not in event:
-        return {
-            'statusCode': 400,
-            'body': json.dumps({'error': 'Missing id value in the request'})
-        }
-    
-
-    response = table.put_item(
-        Item={
-            'id': event['id']
-        }
-    )
-    
-    return {
-        'statusCode': 200,
-        'body': json.dumps({'message': 'Data stored successfully'})
-    }
-
+![image](https://user-images.githubusercontent.com/98828377/234109465-6295c06f-6d23-4a8d-82f5-220b673260f2.png)
 
 

@@ -32,3 +32,4 @@ Lambda function for DynamoDB
 
 ## 01/05/2023
 อัพเดทงาน 
+- ได้รับ model

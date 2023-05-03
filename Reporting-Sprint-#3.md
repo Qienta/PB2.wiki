@@ -10,7 +10,7 @@
 ในส่วนของ Lamda ที่เป็นส่วนต่อ Lamda ที่ดึงไฟล์จาก S3 bucket มาประมวลผลนั้นสามารถ Getค่าจากS3 และส่งผลลัพธ์กลับไปที่ผู้ใช้ได้แล้ว
 
 ## 24/04/2023
-คุยกันได้แต่ละส่วนแล้ว ขาดส่วน Classification ASDFGH
+คุยกันได้แต่ละส่วนแล้ว ขาดส่วน Classification 
 
 Lambda function for DynamoDB
 

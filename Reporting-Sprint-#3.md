@@ -46,6 +46,7 @@ Lambda function for DynamoDB
 - Lambda APIcall_LD สามารถส่งไฟล์เสียง.wav เข้าสู่S3 bucket ได้แล้ว 
 - Lambda Get_ValueFromS3 สามารถ Detect และ Get ไฟล์เสียงที่ถูกส่งเข้ามาใน S3 bucket ได้แล้ว 
 - Lambda ส่วนที่ส่งต่อ ไปที่ DynamoDB สามารถส่งรายละเอียดของไฟล์เสียงไปที่ฐานข้อมูลได้แล้ว
+![a](https://cdn.discordapp.com/attachments/690151693220053029/1103404004723150848/sds.png)
 - ได้รับ Model analyse audio แล้ว
 
 ## สิ่งที่คาดหวังใน Sprint 4

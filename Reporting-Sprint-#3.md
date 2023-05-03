@@ -1,6 +1,15 @@
 # Sprint 3 
 ## 10/04/2023
 **สรุปประชุม**
+แจกแจงงานใน sprint 3
+
+lambda -> (audio object file ) -> S3
+
+lambda (compute) -> object end point + result -> dynamo db
+
+(option) add VPC (edited)
+
+แบมดูเรื่องไฟล์เสียง ไปป์ดูเรื่อง S3 บลูดูเรื่อง DynamoDB
 ## 17/04/2023
 ในส่วนของ create audio file ติดปัญหาที่ ไม่สามารถสร้าง file ขึ้นมาใหม่ได้ <br>ทำให้เปิด file เพื่อเขียน content ที่ได้จาก Line ไม่ได้ *แก้ได้แล้ว<br>
 สามารถ upload file จาก test และ line โดยตรงได้ แต่ content ข้างในเป็น error <br>
@@ -28,8 +37,8 @@ Lambda function for DynamoDB
 
 ## 01/05/2023
 อัพเดทงาน 
-- ได้รับ model
-- แก้ไข architect เปลี่ยนจาก Line เชื่อม Lambda โดยตรงให้เป็น Line -> API gateway -> Lambda <br>เพื่อให้ Lambda สามารถทำงานตามลำดับกันได้ + Line สามารถเชื่อม webhook ได้แค่ 1 endpoint ทำให้ถ้าหากใช้ lambda ตัวเดิมเพื่อตอบกลับ จะต้อง compile ตั้งแต่ต้น<br> เราจึงตัดสินใจให้ API gateway เป็นตัวเชื่อม webhook แทน
+- ได้รับ Model
+- แก้ไข Architecture เปลี่ยนจาก Line เชื่อม Lambda โดยตรงให้เป็น Line -> API gateway -> Lambda <br>เพื่อให้ Lambda สามารถทำงานตามลำดับกันได้ + Line สามารถเชื่อม Webhook ได้แค่ 1 Endpoint ทำให้ถ้าหากใช้ Lambda ตัวเดิมเพื่อตอบกลับ จะต้อง compile ตั้งแต่ต้น<br> เราจึงตัดสินใจให้ API Gateway เป็นตัวเชื่อม Webhook แทน
 
 
 
@@ -37,10 +46,10 @@ Lambda function for DynamoDB
 ![a](https://cdn.discordapp.com/attachments/965395490600521741/1103363233877860482/229684789-e85b36a0-1daa-44cd-bedb-f9801fbefd0e.jpg)
 - Lambda APIcall_LD สามารถส่งไฟล์เสียง.wav เข้าสู่S3 bucket ได้แล้ว 
 - Lambda Get_ValueFromS3 สามารถ Detect และ Get ไฟล์เสียงที่ถูกส่งเข้ามาใน S3 bucket ได้แล้ว 
-- Lambda ส่วนที่ส่งต่อ ไปที่ DynamoDB สามารถส่งรายละเอียดของไฟล์เสียงไปที่ญานข้อมูล ได้แล้ว
-- ได้รับ model analyse audio แล้ว
+- Lambda ส่วนที่ส่งต่อ ไปที่ DynamoDB สามารถส่งรายละเอียดของไฟล์เสียงไปที่ฐานข้อมูลได้แล้ว
+- ได้รับ Model analyse audio แล้ว
 
 ## สิ่งที่คาดหวังใน Sprint 4
-- สามารถแก้ไขปัญหาเรื่อง Lambda ไม่สามรถเชื่อมกับ Webhook ได้ทุกตัว
-- implement ส่วนของ compute เสียงทุเรียน ได้สำเร็จ
-- ระบบมีความปลอดภัย (Security) พิ้นฐานตาม Well Architected Framework aws
+- สามารถแก้ไขปัญหาเรื่อง Lambda ไม่สามารถเชื่อมกับ Webhook ได้ทุกตัว
+- Implement ส่วน compute เสียงทุเรียน ได้สำเร็จ
+- ระบบมีความปลอดภัย (Security) พิ้นฐานตาม AWS Well Architected Framework

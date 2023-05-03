@@ -31,3 +31,4 @@ Lambda function for DynamoDB
 - ได้รับ model
 - แก้ไข architect เปลี่ยนจาก Line เชื่อม Lambda โดยตรงให้เป็น Line -> API gateway -> Lambda <br>เพื่อให้ Lambda สามารถทำงานตามลำดับกันได้ + Line สามารถเชื่อม webhook ได้แค่ 1 endpoint ทำให้ถ้าหากใช้ lambda ตัวเดิมเพื่อตอบกลับ จะต้อง compile ตั้งแต่ต้น<br> เราจึงตัดสินใจให้ API gateway เป็นตัวเชื่อม webhook แทน
 
+![a](https://cdn.discordapp.com/attachments/965395490600521741/1103363233877860482/229684789-e85b36a0-1daa-44cd-bedb-f9801fbefd0e.jpg)

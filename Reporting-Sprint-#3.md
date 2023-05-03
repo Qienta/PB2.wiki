@@ -39,8 +39,7 @@ Lambda function for DynamoDB
 อัพเดทงาน 
 - ได้รับ Model
 - แก้ไข Architecture เปลี่ยนจาก Line เชื่อม Lambda โดยตรงให้เป็น Line -> API gateway -> Lambda <br>เพื่อให้ Lambda สามารถทำงานตามลำดับกันได้ + Line สามารถเชื่อม Webhook ได้แค่ 1 Endpoint ทำให้ถ้าหากใช้ Lambda ตัวเดิมเพื่อตอบกลับ จะต้อง compile ตั้งแต่ต้น<br> เราจึงตัดสินใจให้ API Gateway เป็นตัวเชื่อม Webhook แทน
-![](https://cdn.discordapp.com/attachments/1067307695469768736/1103371232788889640/Untitled-3.jpg)
-
+![image](https://cdn.discordapp.com/attachments/1067307695469768736/1103371232788889640/Untitled-3.jpg)
 
 ## สรุปสิ่งที่ได้ทำใน Sprint 3 
 ![a](https://cdn.discordapp.com/attachments/965395490600521741/1103363233877860482/229684789-e85b36a0-1daa-44cd-bedb-f9801fbefd0e.jpg)

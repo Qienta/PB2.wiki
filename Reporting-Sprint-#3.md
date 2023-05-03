@@ -7,11 +7,7 @@
 ![image](https://user-images.githubusercontent.com/101278766/232523041-bdb24428-1e55-4d8f-a231-38c1066ac74e.png)
 ![image](https://user-images.githubusercontent.com/101278766/232523139-882bc327-79fc-4e1b-ab13-9b58d31e45d8.png)
 
-บลู
-ไปป์ 
-ทำส่วนต่อ Lambda ทั้งหมด 
-
-ได้อะไรบ้างใน7 วันนี้
+ในส่วนของ Lamda ที่เป็นส่วนต่อ Lamda ที่ดึงไฟล์จาก S3 bucket มาประมวลผลนั้นสามารถ Getค่าจากS3 และส่งผลลัพธ์กลับไปที่ผู้ใช้ได้แล้ว
 
 ## 24/04/2023
 คุยกันได้แต่ละส่วนแล้ว ขาดส่วน Classification ASDFGH

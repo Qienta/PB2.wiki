@@ -47,9 +47,10 @@ Lambda function for DynamoDB
 - Lambda Get_ValueFromS3 สามารถ Detect และ Get ไฟล์เสียงที่ถูกส่งเข้ามาใน S3 bucket ได้แล้ว 
 - Lambda ส่วนที่ส่งต่อ ไปที่ DynamoDB สามารถส่งรายละเอียดของไฟล์เสียงไปที่ฐานข้อมูลได้แล้ว
 ![a](https://cdn.discordapp.com/attachments/690151693220053029/1103404004723150848/sds.png)
-- ได้รับ Model analyse audio แล้ว
-
+- ได้รับ Model analyze audio แล้ว
+- หลังจากที่เชื่อม API gateway กับ line แทน Lambda เชื่อม line โดยตรงแล้วพบว่า webhook ต้องเชื่อมไปที่ path ของ lambda นั้นถึงจะทำงาน แต่เป้าหมายคืออยากให้ส่งไปที่ lambda 2 ตัวพร้อมกัน ติดที่ path ใส่ได้แค่ที่เดียว
 ## สิ่งที่คาดหวังใน Sprint 4
 - สามารถแก้ไขปัญหาเรื่อง Lambda ไม่สามารถเชื่อมกับ Webhook ได้ทุกตัว
+
 - Implement ส่วน compute เสียงทุเรียน ได้สำเร็จ
 - ระบบมีความปลอดภัย (Security) พิ้นฐานตาม AWS Well Architected Framework
